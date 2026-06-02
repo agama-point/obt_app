@@ -481,8 +481,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 📧 Contact & Support
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/obt-uart-blockchain-tool/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/obt-uart-blockchain-tool/discussions)
-- **Email**: your.email@example.com
+- **Email**: agamapoint@protonmail.com
 
 ---
 
