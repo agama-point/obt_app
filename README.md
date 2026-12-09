@@ -478,6 +478,19 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
+## Further reading
+
+Explore One Byte Toy (OBT) and its mathematical foundations on the AgamaPoint blog:
+
+- [A small field, every point in view: F17](https://www.agamapoint.com/bitcoin/blog/202501f17.html) — a gentle introduction to elliptic curves.
+- [One Byte Toy: Bitcoin ideas you can try](https://www.agamapoint.com/bitcoin/blog/202511obt.html) — keys, signatures, transactions and blocks.
+- [From F17 to F251: inside the OBT curve](https://www.agamapoint.com/bitcoin/blog/202512f251.html) — the elliptic-curve arithmetic used in OBT.
+- [Bit·Block·Rithm: inside the OBT playground](https://www.agamapoint.com/bitcoin/blog/202512bbr.html) — the architecture and interactive experiments behind OBT.
+- [OBT Wallet: learn by building a transaction](https://www.agamapoint.com/bitcoin/blog/202602obtw.html) — browser-based exploration of keys, UTXOs and signing.
+- [Shor, step by step: recover a toy elliptic-curve key](https://www.agamapoint.com/bitcoin/blog/202601shf17.html) — exploring quantum key recovery on small curves.
+
+---
+
 ## 📧 Contact & Support
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/obt-uart-blockchain-tool/issues)
